@@ -2,7 +2,7 @@
 Cero-macro is joystick macro runner for Windows applications.
 You can edit and run any kind of joystick macros.
 
-<a href="https://raw.githubusercontent.com/wiki/cero-t/cero-macro.go/images/screenshot1.png"><img src="https://raw.githubusercontent.com/wiki/cero-t/cero-macro.go/images/screenshot1.png" alt="Screen Shot" width="100""></a>
+<a href="https://raw.githubusercontent.com/wiki/cero-t/cero-macro.go/images/screenshot2.png"><img src="https://raw.githubusercontent.com/wiki/cero-t/cero-macro.go/images/screenshot2.png" alt="Screen Shot" width="300""></a>
 
 ## Why cero-macro?
 Some kinds of games block simple keyboard macros such as WSH program or AutoHotKey.
